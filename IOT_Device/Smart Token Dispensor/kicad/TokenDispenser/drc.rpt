@@ -1,0 +1,34 @@
+** Drc report for TokenDispenser.kicad_pcb **
+** Created on 2026-12-08T17:57:54 **
+** Report includes: Errors, Warnings **
+
+** Found 4 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(50.0000 mm, 85.0000 mm): Segment on Edge.Cuts
+    @(49.7200 mm, 61.0900 mm): Reference field of U2
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(50.0000 mm, 50.0000 mm): Segment on Edge.Cuts
+    @(51.0000 mm, 72.4700 mm): Rectangle of U2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(50.0000 mm, 85.0000 mm): Segment on Edge.Cuts
+    @(49.9500 mm, 78.2500 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(50.0000 mm, 85.0000 mm): Segment on Edge.Cuts
+    @(51.2000 mm, 78.2500 mm): Segment of J4 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

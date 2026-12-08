@@ -1,0 +1,8 @@
+# router / KiCad scratch files (make_pcb.py and route_pcb.py write them again)
+__pycache__/
+*.kicad_prl
+*.dsn
+*.ses
+*-backups/
+fp-info-cache
+TokenDispenser/fab/gerber/

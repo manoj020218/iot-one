@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Jenix_TokenDispenser")(type "KiCad")(uri "${KIPRJMOD}/../Jenix_TokenDispenser.kicad_sym")(options "")(descr "Token dispenser modules"))
+)

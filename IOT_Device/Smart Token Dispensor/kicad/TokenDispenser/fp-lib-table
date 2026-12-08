@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Jenix_TokenDispenser")(type "KiCad")(uri "${KIPRJMOD}/../Jenix_TokenDispenser.pretty")(options "")(descr "Token dispenser modules"))
+)
